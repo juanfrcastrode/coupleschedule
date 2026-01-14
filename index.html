@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Calendário do Casal 💙</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN SIMPLES -->
+<div id="login">
+  <h1>💙 Nosso Calendário</h1>
+  <input type="password" id="password" placeholder="Senha do casal">
+  <button onclick="checkPassword()">Entrar</button>
+  <p id="error"></p>
+</div>
+
+<!-- APP -->
+<div id="app" class="hidden">
+  <header>
+    <button onclick="changeMonth(-1)">◀</button>
+    <h2 id="monthYear"></h2>
+    <button onclick="changeMonth(1)">▶</button>
+  </header>
+
+  <div id="calendar"></div>
+
+  <section id="photo-section">
+    <h3>📸 Foto do mês</h3>
+    <input type="file" accept="image/*" onchange="uploadPhoto(event)">
+    <img id="monthPhoto">
+  </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

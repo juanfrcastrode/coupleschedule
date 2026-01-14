@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #021b3a, #043b6f);
+  color: white;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.hidden {
+  display: none;
+}
+
+#login {
+  max-width: 300px;
+  margin: 100px auto;
+  text-align: center;
+}
+
+#login input, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  background: #4da3ff;
+  font-weight: bold;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+
+#calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  padding: 10px;
+}
+
+.day {
+  background: rgba(255,255,255,0.15);
+  padding: 10px;
+  border-radius: 6px;
+  min-height: 60px;
+}
+
+.holiday {
+  background: #ffcccb;
+  color: black;
+}
+
+#photo-section {
+  text-align: center;
+  padding: 15px;
+}
+
+#monthPhoto {
+  max-width: 90%;
+  margin-top: 10px;
+  border-radius: 10px;
+}
